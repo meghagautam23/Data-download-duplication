@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Download Duplicate Guard",
+  "version": "2.0.0",
+  "description": "Detect duplicate downloads using backend SHA256 hashing.",
+  "permissions": [
+    "downloads",
+    "storage",
+    "notifications",
+    "tabs"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:5000/*",
+    "http://localhost:5000/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Duplicate Download Guard",
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
